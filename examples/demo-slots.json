@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "data_product": "toocoldcc_composite_lite_teaching_slots",
+  "latest_period": "2099-05",
+  "slots_per_period": 20,
+  "note": "合成测试样例，不含官网或历史行业权重。",
+  "rows": [
+    {
+      "period": "2099-05",
+      "industry": "示例行业甲",
+      "slots": 12
+    },
+    {
+      "period": "2099-05",
+      "industry": "示例行业乙",
+      "slots": 8
+    }
+  ]
+}

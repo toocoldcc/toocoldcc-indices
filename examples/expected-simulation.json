@@ -1,0 +1,136 @@
+{
+  "metrics": {
+    "total_return": "0.03",
+    "max_drawdown": "0",
+    "annual_return": "7.664814402689565189162809606",
+    "calendar_days": 5
+  },
+  "nav": [
+    {
+      "date": "2020-01-02",
+      "cash": "0.00",
+      "equity": "10000.00",
+      "nav": "1"
+    },
+    {
+      "date": "2020-01-03",
+      "cash": "0.00",
+      "equity": "10000.00",
+      "nav": "1"
+    },
+    {
+      "date": "2020-01-06",
+      "cash": "1000.00",
+      "equity": "10000.00",
+      "nav": "1"
+    },
+    {
+      "date": "2020-01-07",
+      "cash": "200.00",
+      "equity": "10300.00",
+      "nav": "1.03"
+    }
+  ],
+  "fills": [
+    {
+      "date": "2020-01-02",
+      "symbol": "DEMO_A",
+      "side": "buy",
+      "shares": 1000,
+      "price": "10.00",
+      "fee": "0.00",
+      "commission": "0.00",
+      "transfer_fee": "0.00",
+      "stamp_duty": "0.00",
+      "slippage": "0.00",
+      "dividend_tax": "0",
+      "signal_date": "2019-12-31",
+      "retry": false,
+      "buy_reason": ""
+    },
+    {
+      "date": "2020-01-07",
+      "symbol": "DEMO_A",
+      "side": "sell",
+      "shares": 2000,
+      "price": "4.60",
+      "fee": "0.00",
+      "commission": "0.00",
+      "transfer_fee": "0.00",
+      "stamp_duty": "0.00",
+      "slippage": "0.00",
+      "dividend_tax": "0.00",
+      "signal_date": "2020-01-06",
+      "retry": false,
+      "buy_reason": ""
+    },
+    {
+      "date": "2020-01-07",
+      "symbol": "DEMO_B",
+      "side": "buy",
+      "shares": 1000,
+      "price": "10.00",
+      "fee": "0.00",
+      "commission": "0.00",
+      "transfer_fee": "0.00",
+      "stamp_duty": "0.00",
+      "slippage": "0.00",
+      "dividend_tax": "0",
+      "signal_date": "2020-01-06",
+      "retry": false,
+      "buy_reason": ""
+    }
+  ],
+  "unfilled": [
+    {
+      "date": "2020-01-03",
+      "symbol": "DEMO_A",
+      "side": "sell",
+      "reason": "suspended",
+      "shares": 1000
+    },
+    {
+      "date": "2020-01-03",
+      "symbol": "DEMO_B",
+      "side": "buy",
+      "reason": "limit_up",
+      "shares": 1000
+    },
+    {
+      "date": "2020-01-06",
+      "symbol": "DEMO_A",
+      "side": "sell",
+      "reason": "limit_down",
+      "shares": 2000
+    },
+    {
+      "date": "2020-01-06",
+      "symbol": "DEMO_B",
+      "side": "buy",
+      "reason": "cash_or_lot",
+      "shares": 900
+    }
+  ],
+  "positions": {
+    "DEMO_B": 1000
+  },
+  "fractional_settlements": [],
+  "limit_fallbacks": [
+    {
+      "date": "2020-01-03",
+      "symbol": "DEMO_B",
+      "estimated": [
+        "limit_up",
+        "limit_down"
+      ],
+      "source": "synthetic rule for this session",
+      "pre_close": "10",
+      "pct": "0.10",
+      "tick": "0.01",
+      "limit_up": "11.00",
+      "limit_down": "9.00"
+    }
+  ],
+  "pending_sells": {},
+  "pending_buys": {}
+}

@@ -1,0 +1,38 @@
+{
+  "schedule": [
+    {
+      "period": "2099-05",
+      "signal_date": "2099-04-30",
+      "trade_date": "2099-05-04"
+    }
+  ],
+  "candidates": [
+    {
+      "as_of": "2099-04-30",
+      "price_as_of": "2099-04-30",
+      "symbol": "DEMO_A",
+      "industry": "示例行业甲",
+      "total_market_cap": "1000",
+      "close_raw": "10",
+      "min_buy": 100
+    },
+    {
+      "as_of": "2099-04-30",
+      "price_as_of": "2099-04-30",
+      "symbol": "DEMO_B",
+      "industry": "示例行业乙",
+      "total_market_cap": "9999",
+      "close_raw": "201",
+      "min_buy": 100
+    },
+    {
+      "as_of": "2099-04-30",
+      "price_as_of": "2099-04-30",
+      "symbol": "DEMO_C",
+      "industry": "示例行业乙",
+      "total_market_cap": "999",
+      "close_raw": "200",
+      "min_buy": 100
+    }
+  ]
+}

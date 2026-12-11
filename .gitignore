@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+inputs/
+outputs/
+.env*
+*.parquet
+*.sqlite*
+*.db
+
+# Website data must not be bundled. Keep downloaded inputs under inputs/.
+/data/composite-lite-teaching-history.json
+/data/SHA256SUMS
